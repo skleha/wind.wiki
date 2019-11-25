@@ -24,9 +24,9 @@ In addition, this project will include:
 ## Architecture and Technologies
 This project will be implemented with the following technologies:
 
-* JavaScript for data retrieval, normalization and storage,
-* D3 for effects rendering,
-* Browserify to bundle js files.
+* JavaScript for data retrieval, normalization and storage
+* D3 for effects rendering
+* And Browserify to bundle js files
 
 In addition to the entry file, there will be three scripts involved in this project:
 
@@ -36,20 +36,14 @@ In addition to the entry file, there will be three scripts involved in this proj
 
 ## Implementation Timeline<br></br>
 __Day 1__: Setup all necessary Node modules, including getting webpack up and running and D3 installed. Write a basic entry file and work on understanding the API.  Write a script, wind.js, to make an API call, retrieve the necessary data, and store in an object of use.
-
+<br></br>
 __Day 2__: Spend the day learning the D3 library and my particular application of that library.
-
+<br></br>
 __Day 3__: Integrate D3 library in rendering.js.  Produce a single graph with a single line.
-
+<br></br>
 __Day 4__: Construct console.js.  Produce a single graph with a single line.
-
+<br></br>
 __Day 5__: Flex Day.  Produce a single graph with a single line.
-
-
-
-
-
-
 
 ## Bonus Features<br></br>
 There are many directions in which the Wind App could go.  Some of these directions include:
