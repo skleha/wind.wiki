@@ -9,9 +9,9 @@ The user can manipulate the data in other ways, as outlined below in the Functio
 
 ## Functionality & MVP
 * Wind is a single page app.
-* Windspeed for Fort Point, San Francisco renders as a line graph, Y-axis denoting speed in mph and X-axis denoting time.
+* Windspeed for Fort Point, San Francisco renders as a line graph, Y-axis denoting speed in mph and X-axis denoting time for the default time period, which is same day from 9am to 6pm.
 * A console allowing for data manipulation is adjacent to the line graph.
-* Users can select another day, other than the default which is yesterday.
+* Users can select another day, other than the default which is today.
 * Users can display up to 5 days worth of data on the graph.
 
 In addition, this project will include:
